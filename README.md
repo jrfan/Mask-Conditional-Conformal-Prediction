@@ -6,7 +6,7 @@ This repository accompanies the AISTATS 2026 submission *"Mask-Conditional Confo
 It supports reproducibility: from generating synthetic and real datasets, to running experiments and visualizing results.
 
 ## Requirements
-
+We recommend Python 3.11.
 All dependencies are listed in `requirements.txt`.  
 To install:
 
@@ -22,7 +22,7 @@ cp_general_missing/
 ├── *.py                   # Experiment scripts and model implementations
 ├── *.sh                   # Shell scripts for running full experiments
 ├── *.ipynb                # Jupyter notebooks to visualize experiment results
-├── requirements.txt       # Python dependencies
+└── requirements.txt       # Python dependencies
 
 ## Running Experiments
 
@@ -50,4 +50,8 @@ After running experiments, open the corresponding notebook to generate plots and
 ## Notes
 
 - All synthetic datasets are auto-generated during script execution.
+
+## License
+
+This code is released under the MIT License. 
 
